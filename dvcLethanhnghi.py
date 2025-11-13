@@ -45,7 +45,8 @@ driver.quit()
 df = pd.DataFrame(rows, columns=["STT", "Đơn vị", "Điểm"])
 
 # === Ghi vào Google Sheet ===
-SPREADSHEET_ID = "1ccuboj2cscbjNICqtdSEK1Ey51WimpeUsAKPBr43wSU"
+# SPREADSHEET_ID = "1ccuboj2cscbjNICqtdSEK1Ey51WimpeUsAKPBr43wSU" #File cu
+SPREADSHEET_ID = "1_aCKYlzEDwvRHPAzmDZm44ga1HD7jrvpYOsMbRJbdJs" #File moi Dich vu cong 2025_Day
 SHEET_NAME = "Sheet1"  # đổi nếu khác
 
 creds = Credentials.from_service_account_file("service_account.json", scopes=["https://www.googleapis.com/auth/spreadsheets"])
