@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "date": "23/09/2025",
+      "thu": "Thứ ba",
+      "buoi": "Cả ngày",
+      "time": "8:00",
+      "noidung": "Lắp đặt kỹ thuật và check hệ thống IOC phục vụ trình chiếu đại hội",
+      "chu_tri": "PGĐ Thuật",
+      "thanh_phan": "Đc : Thuật, Thanh, Tiến, Toản, Hoàn, VNPT, Viettel (Camera)",
+      "dia_diem": "Trung tâm hội nghị biểu diễn",
+      "ghi_chu": "",
+      "hash": "58aa632bfc5e3bf59f99ad4fccbff52b"
+    },
+    {
+      "date": "23/09/2025",
+      "thu": "Thứ ba",
+      "buoi": "Chiều",
+      "time": "14:00",
+      "noidung": "Hội đồng tư vấn tuyển chọn thực hiện nhiệm vụ khoa học và công nghệ cấp thành phố: Nghiên cứu ứng dụng ghép thận từ người hiến sống và người hiến chết não tại Bệnh viện Hữu nghị Việt Tiệp",
+      "chu_tri": "",
+      "thanh_phan": "Đ/c Trần Hùng dự đưa tin",
+      "dia_diem": "phòng hội thảo tầng 2, Sở KHCN",
+      "ghi_chu": "",
+      "hash": "0ba7b046765074d3b4270d720a8ff316"
+    },
+    {
+      "date": "24/09/2025",
+      "thu": "Thứ tư",
+      "buoi": "Cả ngày",
+      "time": "8:00",
+      "noidung": "Phục vụ Đại hội Đảng bộ TP Hải Phòng",
+      "chu_tri": "GĐ",
+      "thanh_phan": "Đ/c : PGĐ Thuật, Thanh, Đông Huy, Phòng Hạ tầng & CĐS",
+      "dia_diem": "Trung tâm Hội nghị biểu diễn TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "0b7beb9a0ba4550aacd3d89fc58b7c4b"
+    },
+    {
+      "date": "24/09/2025",
+      "thu": "Thứ tư",
+      "buoi": "Sáng",
+      "time": "8:00",
+      "noidung": "Thực hiện đề tài KHCN : \"Nghiên cứu sử dụng thức ăn bổ sung thảo dược trong chăn nuôi gà đẻ để sản xuất \"trứng gà thảo dược\" trên địa bàn tỉnh Hải Dương\"",
+      "chu_tri": "",
+      "thanh_phan": "Đ/c: Quế, Giang",
+      "dia_diem": "Trạm Thủy sản,Chăn nuôi và Thú y Cẩm Bình, phường Việt Hòa, TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "3f69720fc49afe5b3fe93b2e2208159d"
+    },
+    {
+      "date": "24/09/2025",
+      "thu": "Thứ tư",
+      "buoi": "Chiều",
+      "time": "14:00",
+      "noidung": "Hội thảo \"Xây dựng mô hình chuyển đổi số trong quản trị và tổ chức đào tạo tại các cơ sở giáo dục đại học và giáo dục chuyên nghiệp tại tỉnh Hải Dương\"",
+      "chu_tri": "",
+      "thanh_phan": "Đ/c Kim Dung",
+      "dia_diem": "Phòng họp tầng 3 Nhà Hiệu bộ, Trường Đại học Hải Dương - Số 42 Nguyễn Thị Duệ, phường Lê Thanh Nghị, TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "3fcfde977f326e43a78e73b337ad94c2"
+    },
+    {
+      "date": "24/09/2025",
+      "thu": "Thứ tư",
+      "buoi": "Chiều",
+      "time": "14:00",
+      "noidung": "Hội đồng tư vấn tuyển chọn thực hiện nhiệm vụ khoa học và công nghệ cấp thành phố: Nghiên cứu hiệu quả điều trị phác đồ N-acetylcystein ở bệnh nhân sốt xuất huyết dengue có dấu hiệu cảnh báo và nặng.",
+      "chu_tri": "",
+      "thanh_phan": "Đ/c Trần Hùng dự đưa tin",
+      "dia_diem": "phòng hội thảo tầng 2, Sở KHCN",
+      "ghi_chu": "",
+      "hash": "100f62fcf597c4061331349888757e48"
+    },
+    {
+      "date": "25/09/2025",
+      "thu": "Thứ năm",
+      "buoi": "Cả ngày",
+      "time": "8:00",
+      "noidung": "Phục vụ Đại hội Đảng bộ TP Hải Phòng",
+      "chu_tri": "GĐ",
+      "thanh_phan": "Đ/c : PGĐ Thuật, Thanh, Đông Huy, Phòng Hạ tầng & CĐS",
+      "dia_diem": "Trung tâm Hội nghị biểu diễn TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "6a6d7bc93bf315923bf05a78236da58e"
+    },
+    {
+      "date": "26/09/2025",
+      "thu": "Thứ sáu",
+      "buoi": "Cả ngày",
+      "time": "8:00",
+      "noidung": "Phục vụ Đại hội Đảng bộ TP Hải Phòng",
+      "chu_tri": "GĐ",
+      "thanh_phan": "Đ/c : PGĐ Thuật, Thanh, Đông Huy, Phòng Hạ tầng & CĐS",
+      "dia_diem": "Trung tâm Hội nghị biểu diễn TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "499117ff567647d1a468d105b571f826"
+    },
+    {
+      "date": "27/09/2025",
+      "thu": "Thứ bảy",
+      "buoi": "Cả ngày",
+      "time": "8:00",
+      "noidung": "Phục vụ Đại hội Đảng bộ TP Hải Phòng",
+      "chu_tri": "GĐ",
+      "thanh_phan": "Đ/c : PGĐ Thuật, Thanh, Đông Huy, Phòng Hạ tầng & CĐS",
+      "dia_diem": "Trung tâm Hội nghị biểu diễn TP Hải Phòng",
+      "ghi_chu": "",
+      "hash": "5742fc7f261cdaafd43760765b1f42fe"
+    }
+  ]
+}
